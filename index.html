@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student-management-system</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    
+    <div class="page">
+        
+        <!-- slidebar --> 
+        <div class="container">
+
+            <h1 class="header">Student Management</h1>
+            <hr>
+            
+            <div class="dash">
+                <p> <i class="fa-solid fa-house"></i> Dashboard</p>
+            </div>
+            
+            <div class="stu">
+                <p> <i class="fa-solid fa-child"></i> Students</p>
+            </div>
+            
+            <div class="cor">
+                <p><i class="fa-solid fa-book"></i> Courses </p>
+            </div>
+            
+            <div class="res">
+                <p> <i class="fa-solid fa-square-poll-vertical"></i> Results</p>
+            </div>
+            
+            <div class="set">
+                <p> <i class="fa-solid fa-gear"> </i> Settings </p>
+            </div>
+        </div>   
+
+         <!--HOME PAGE  -->
+
+        <div class="homepage"> 
+            <div class="pa">
+               <p >welcome to our community</p>
+               <p class="para" >choose what you need from sildbar</p> 
+            </div> 
+
+        </div>  
+        <div class="dashboard">
+         <!--dashboard  -->
+           <p class="tcou">Total courses
+            <i id="totalcourses">0</i>
+
+         </p>
+         
+         <p class="tstu">Tot Students<i  id="totalteachers">0</i>
+        </p>
+
+         <p class="ttea"> Tot taechcers <i id="totalstudents">0</i>
+
+         </p>
+       
+         </div>
+
+
+        <!--STUDENT PAGE  -->
+        <div class="students">
+            <h1>STUDENTS</h1>
+            <hr>
+            <p>Enter sttudent id</p>
+            <input type="text"  class="search"  placeholder="search student  " ><i class="searchdes fa-solid fa-magnifying-glass"></i>
+            <button class="btn">Add new Student  <i class="fa-solid fa-plus"></i></button>
+            <table class="tab">
+               <tr class="head">
+                <th class="head">Name</th>
+                <th class="head">Age</th>
+                <th class="head">Phone</th>
+                <th class="head">Email</th>
+                <th class="head">Courses</th>
+                <th class="head">City</th>
+               </tr>
+            </table>
+
+
+
+
+
+
+
+        </div>
+        <!-- Results Page -->
+        <div class="results">
+            <p>no results yet</p>
+        </div>
+
+        <!-- Courses Page -->
+        <div class="courses">
+            <p>no courses yet</p>
+        </div>
+
+    </div> 
+
+
+      <script src="script.js"></script>
+    
+</body>
+</html>   
+
+
+
+
+
+
+   
+    
+
+    

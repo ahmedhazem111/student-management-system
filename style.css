@@ -1,0 +1,239 @@
+.page{
+    display: flex;
+}
+
+.container{
+    border: 1px black solid;
+    width: 20%;
+    height:100vh ;
+    margin-left: -5px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight:bold ;
+    font-size: larger;
+    background-color:rgba(182, 119, 31, 0.393) ;
+
+
+}
+.container:hover{
+    border: 1px black solid;
+}
+.dash,
+.stu,
+.set,
+.cor,
+.res{
+    padding: 20px;
+    padding-left: 10px;
+    
+}
+
+.dash:hover,
+.stu:hover,
+.set:hover,
+.cor:hover,
+.res:hover{
+    background-color:rgba(127, 86, 29, 0.211) ;
+    cursor:pointer;
+    transition: 0.4s;
+
+    
+}
+.header{
+    font-size: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 5px;
+
+}
+
+.homepage{
+    
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: x-large;
+    font-weight: bolder;
+    width: 100%;
+    height: 100vh;
+    /* border: 1px solid black; */
+    background-image: url(IMG/Gemini_Generated_Image_cas7r6cas7r6cas7.jpeg);
+    opacity: 0.9;
+     
+    
+}
+.pa{
+    transform: translate(450px,300px);
+
+}
+
+.para{
+    margin-left: -85px;
+    font-weight: 100;
+    font-family: cursive;
+    margin-top: -20px;
+    font-size: 30px;
+    color: rgb(253, 246, 246);
+    border: 3px solid gray;
+    border-radius: 10px;
+    display: inline-block;
+    padding-left: 10px;
+    padding-right: 10px;
+    
+   
+ }  
+ .dashboard{
+    display: none;
+    background-color:rgba(182, 119, 31, 0.393) ;
+     width: 100%;
+    height: 100vh;
+    /* margin-top: 30px; */
+    margin-left: 20px;
+    position: relative;
+    
+    
+
+
+ }
+ .dashboard p{
+    background-color:white ;
+    position: absolute;
+    top: 60px;
+    left: 50px;
+    display: inline;
+    padding: 20px;
+    margin: 80px;
+    border: solid 1px black;
+    border-radius:  4px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: larger;
+    font-weight: bold;
+    position: relative;
+
+
+ }
+ .dashboard p i{
+    position: absolute;
+    top: 20px;
+    left :-2px;
+    padding: 30px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+    border-radius: 8px;
+    margin-top: 45px;
+    width: 115px;
+    height: 70vh;
+    
+
+
+ }
+
+ .tstu{
+    border:5px solid black;
+ }
+.students{
+    display: none;
+     width: 100%;
+    height: 100vh;
+
+} 
+.students h1{
+    text-align: center;
+    
+}
+.students p{
+    margin-top: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    display: inline block;
+    margin-left: 80px;
+
+    
+
+
+}
+.students input{
+    width: 60%;
+    height: 28px;
+    margin-left: 178px;
+    margin-top: -45px;
+}
+.students input:hover{
+    border:solid 3px black;
+    transition: 1s;
+}
+
+.btn{
+    padding: 5px;
+    padding-left: 20px;
+    padding-right:20px ;
+    color: rgb(101, 18, 18);
+    background-color: rgb(255, 255, 255);
+    margin-left:20px ;
+    
+
+}
+.tab{
+    width:75%;
+     transform: translate(188px,150px);
+     border: solid black 1px;
+     border-collapse: collapse;
+     
+
+     
+     
+
+}
+th,
+td{
+    border: 1px black solid;
+    padding: 10px;
+    text-align: center;
+    
+
+}
+.head{
+    border: 2px solid black;
+    padding: 5px;
+     border-collapse: separate;
+
+    
+}
+.searchdes{
+    margin-left: -30px;
+}
+.addstd{
+    margin: 20px;
+    padding: 10px;
+    display: block;
+}
+.courses{
+    margin-left: 13px;
+    background-color: rgba(0, 0, 0, 0.915);
+    color: white;
+    width: 100%;
+    height: 100vh;
+    display: none;
+    
+}
+.courses p{
+      display: inline-block;
+    margin-top: 350px;
+    margin-left: 495px;
+    font-size: 30px;
+}
+
+.results{
+    margin-left: 13px;
+    background-color:rgba(182, 121, 37, 0.523) ;
+    color: white;
+    width: 100%;
+    height: 100vh;
+    display: none;
+    
+}
+.results p{
+    display: inline-block;
+    margin-top: 350px;
+    margin-left: 495px;
+    font-size: 30px;
+}
