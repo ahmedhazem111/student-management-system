@@ -123,7 +123,7 @@ cor.addEventListener("click" , function(){
 
 
 })
-let totalStudents = document.querySelector("#totalstudent");
+let totalStudents = document.querySelector("#totalstudents");
 
 function updateStudentsCount() {
     let count = tab.querySelectorAll("tr").length - 1;
