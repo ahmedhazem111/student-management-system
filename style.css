@@ -237,3 +237,108 @@ td{
     margin-left: 495px;
     font-size: 30px;
 }
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+
+    .page {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .container h1 {
+        text-align: center;
+    }
+
+    .dash,
+    .stu,
+    .set,
+    .cor,
+    .res {
+        display: inline-block;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .homepage,
+    .dashboard,
+    .students,
+    .courses,
+    .results {
+        width: 100%;
+        min-height: 100vh;
+        height: auto;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .pa {
+        transform: none;
+        text-align: center;
+        padding-top: 150px;
+    }
+
+    .para {
+        margin: 0;
+        font-size: 18px;
+    }
+
+    .dashboard p {
+        position: relative;
+        display: block;
+        margin: 30px auto;
+        left: auto;
+        top: auto;
+        width: 70%;
+        text-align: center;
+    }
+
+    .dashboard p i {
+        position: relative;
+        display: block;
+        width: auto;
+        height: auto;
+        margin: 15px auto 0;
+        padding: 10px;
+    }
+
+    .students {
+        overflow-x: auto;
+    }
+
+    .students input.search {
+        width: 65%;
+        margin: 10px;
+    }
+
+    .tab {
+        width: 100%;
+        transform: none;
+        margin-top: 30px;
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 5px;
+        overflow-wrap: anywhere;
+    }
+
+    .addstd input {
+        width: 90%;
+        margin: 5px;
+        box-sizing: border-box;
+    }
+
+    .courses p,
+    .results p {
+        margin: 150px auto;
+        text-align: center;
+        display: block;
+    }
+}
